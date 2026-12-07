@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وصّل | متابعة الطلبات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>وصّل</h1>
+    <p>متابعة طلبات الزبائن</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input id="search" type="search" placeholder="ابحث باسم الزبون...">
+      <select id="sort">
+        <option value="date-desc">الأحدث أولاً</option>
+        <option value="date-asc">الأقدم أولاً</option>
+        <option value="amount-desc">المبلغ: الأعلى أولاً</option>
+        <option value="amount-asc">المبلغ: الأقل أولاً</option>
+      </select>
+    </div>
+
+    <div id="message" role="status"></div>
+    <div id="orders"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
